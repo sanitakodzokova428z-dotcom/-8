@@ -1,0 +1,80 @@
+1
+war and peace
+leo tolstoy
+ast
+1869
+1225
+5000
+1500.50
+2
+crime and punishment
+fyodor dostoevsky
+eksmo
+1866
+672
+3000
+890.75
+3
+the master and margarita
+mikhail bulgakov
+azbuka
+1967
+480
+2500
+1200.00
+4
+1984
+george orwell
+penguin books
+1949
+328
+10000
+750.25
+5
+the great gatsby
+f. scott fitzgerald
+scribner
+1925
+180
+8000
+950.00
+6
+moby dick
+herman melville
+harper & brothers
+1851
+635
+4000
+1100.00
+7
+pride and prejudice
+jane austen
+t. egerton
+1813
+432
+6000
+850.50
+8
+the catcher in the rye
+j.d. salinger
+little, brown
+1951
+277
+6500
+680.00
+9
+to kill a mockingbird
+harper lee
+j.b. lippincott
+1960
+281
+4500
+720.75
+10
+the lord of the rings
+j.r.r. tolkien
+allen & unwin
+1954
+1178
+12000
+2500.00
